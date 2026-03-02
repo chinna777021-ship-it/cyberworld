@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AcademiHub - Premier Learning Platform</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <svg class="logo-icon" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="20" cy="20" r="18" stroke="currentColor" stroke-width="2"/>
+                    <path d="M12 20L18 26L28 14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <span>AcademiHub</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#courses" class="nav-link">Courses</a></li>
+                <li><a href="#resources" class="nav-link">Resources</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+            </ul>
+            <div class="nav-actions">
+                <input type="text" class="search-box" placeholder="Search courses & resources...">
+                <button class="btn-secondary" onclick="openAuthModal('login')">Sign In</button>
+                <button class="btn-primary" onclick="openAuthModal('signup')">Get Started</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Unlock Your Potential with Premium Learning</h1>
+            <p class="hero-subtitle">Discover thousands of expert-led courses and downloadable resources curated by industry professionals. Start your learning journey today.</p>
+            <div class="hero-cta">
+                <button class="btn-primary btn-lg" onclick="scrollTo('courses')">Explore Courses</button>
+                <button class="btn-secondary btn-lg" onclick="scrollTo('resources')">Browse Resources</button>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number">50K+</span>
+                    <span class="stat-label">Active Learners</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">2000+</span>
+                    <span class="stat-label">Courses Available</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">10K+</span>
+                    <span class="stat-label">Resources</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">4.9★</span>
+                    <span class="stat-label">Average Rating</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="hero-visual">
+                <div class="visual-card card-1"></div>
+                <div class="visual-card card-2"></div>
+                <div class="visual-card card-3"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Value Propositions -->
+    <section class="value-props">
+        <h2>Why Choose AcademiHub?</h2>
+        <div class="props-grid">
+            <div class="prop-card">
+                <div class="prop-icon">
+                    <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="20" cy="20" r="18" stroke="currentColor" stroke-width="2"/>
+                        <path d="M14 20L18 24L26 16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                </div>
+                <h3>Expert Instructors</h3>
+                <p>Learn from industry leaders with real-world experience and proven teaching excellence</p>
+            </div>
+            <div class="prop-card">
+                <div class="prop-icon">
+                    <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="8" y="10" width="24" height="20" stroke="currentColor" stroke-width="2"/>
+                        <line x1="14" y1="10" x2="14" y2="30" stroke="currentColor" stroke-width="2"/>
+                        <line x1="26" y1="10" x2="26" y2="30" stroke="currentColor" stroke-width="2"/>
+                    </svg>
+                </div>
+                <h3>Lifetime Access</h3>
+                <p>Purchase once and access your courses and resources forever with continuous updates</p>
+            </div>
+            <div class="prop-card">
+                <div class="prop-icon">
+                    <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="20" cy="20" r="18" stroke="currentColor" stroke-width="2"/>
+                        <path d="M20 10V20M20 20L27 27" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                </div>
+                <h3>Learn at Your Pace</h3>
+                <p>Study whenever and wherever you want with mobile-friendly, self-paced learning</p>
+            </div>
+            <div class="prop-card">
+                <div class="prop-icon">
+                    <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 20C12 15.58 15.58 12 20 12C24.42 12 28 15.58 28 20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        <path d="M28 20C28 24.42 24.42 28 20 28C15.58 28 12 24.42 12 20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                </div>
+                <h3>Certified Learning</h3>
+                <p>Earn recognized certificates to showcase your achievements and boost your career</p>
+            </div>
+            <div class="prop-card">
+                <div class="prop-icon">
+                    <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="20" cy="15" r="5" stroke="currentColor" stroke-width="2"/>
+                        <path d="M10 28C10 23 14.5 20 20 20C25.5 20 30 23 30 28" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                </div>
+                <h3>Community Support</h3>
+                <p>Connect with thousands of learners, share experiences, and get help when needed</p>
+            </div>
+            <div class="prop-card">
+                <div class="prop-icon">
+                    <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M10 18H30M10 26H30M14 10L20 14L26 10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                </div>
+                <h3>Affordable Pricing</h3>
+                <p>Access world-class education at prices that work for students, professionals, and educators</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section id="courses" class="courses-section">
+        <div class="section-header">
+            <h2>Featured Courses</h2>
+            <p>Enroll in industry-leading courses designed to advance your career</p>
+            <div class="filter-bar">
+                <button class="filter-btn active" onclick="filterCourses('all')">All Courses</button>
+                <button class="filter-btn" onclick="filterCourses('tech')">Technology</button>
+                <button class="filter-btn" onclick="filterCourses('business')">Business</button>
+                <button class="filter-btn" onclick="filterCourses('creative')">Creative</button>
+                <button class="filter-btn" onclick="filterCourses('data')">Data Science</button>
+            </div>
+        </div>
+        <div class="courses-grid" id="coursesGrid">
+            <!-- Courses will be dynamically loaded here -->
+        </div>
+        <div class="view-more">
+            <button class="btn-secondary btn-lg">View All Courses</button>
+        </div>
+    </section>
+
+    <!-- Resources Marketplace -->
+    <section id="resources" class="resources-section">
+        <div class="section-header">
+            <h2>Resource Marketplace</h2>
+            <p>Download curated learning materials, templates, and guides</p>
+            <div class="filter-bar">
+                <button class="filter-btn active" onclick="filterResources('all')">All Resources</button>
+                <button class="filter-btn" onclick="filterResources('ebooks')">eBooks</button>
+                <button class="filter-btn" onclick="filterResources('templates')">Templates</button>
+                <button class="filter-btn" onclick="filterResources('guides')">Guides</button>
+                <button class="filter-btn" onclick="filterResources('tools')">Tools</button>
+            </div>
+        </div>
+        <div class="resources-grid" id="resourcesGrid">
+            <!-- Resources will be dynamically loaded here -->
+        </div>
+    </section>
+
+    <!-- Trust Section -->
+    <section class="trust-section">
+        <h2>Trusted by Millions Worldwide</h2>
+        <div class="trust-content">
+            <div class="testimonials">
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"This platform transformed my career. The courses are comprehensive and the instructors are genuinely passionate about teaching."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">JD</div>
+                        <div>
+                            <div class="author-name">James Davis</div>
+                            <div class="author-role">Software Engineer</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"As an educator, I love offering my courses here. The platform is user-friendly and the revenue share is fair. Highly recommended!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">SR</div>
+                        <div>
+                            <div class="author-name">Sarah Rodriguez</div>
+                            <div class="author-role">Course Instructor</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"The resource library saved me so much time. Quality materials at reasonable prices. Worth every penny!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">MP</div>
+                        <div>
+                            <div class="author-name">Michael Patterson</div>
+                            <div class="author-role">Student</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="trust-stats">
+                <div class="trust-stat">
+                    <span class="trust-stat-number">500K+</span>
+                    <span class="trust-stat-label">Total Enrollments</span>
+                </div>
+                <div class="trust-stat">
+                    <span class="trust-stat-number">98%</span>
+                    <span class="trust-stat-label">Satisfaction Rate</span>
+                </div>
+                <div class="trust-stat">
+                    <span class="trust-stat-number">150+</span>
+                    <span class="trust-stat-label">Countries</span>
+                </div>
+                <div class="trust-stat">
+                    <span class="trust-stat-number">24/7</span>
+                    <span class="trust-stat-label">Support</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dashboard Preview (for logged-in users) -->
+    <section class="dashboard-preview">
+        <div class="section-header">
+            <h2>Your Lea            1. Go to Netlify.com or Vercel.com
+            2. Upload e:\app.anti\ folder
+            3. Get live URL instantlyrning Dashboard</h2>
+            <p>Track progress, manage courses, and access your resources in one place</p>
+        </div>
+        <div class="dashboard-grid">
+            <div class="dashboard-card">
+                <h3>📊 Progress Tracking</h3>
+                <p>Monitor completion rates and milestones across all your courses with detailed analytics</p>
+            </div>
+            <div class="dashboard-card">
+                <h3>📚 My Library</h3>
+                <p>Access all purchased courses and downloaded resources organized in your personal library</p>
+            </div>
+            <div class="dashboard-card">
+                <h3>🎯 Learning Goals</h3>
+                <p>Set goals and receive personalized recommendations based on your interests and progress</p>
+            </div>
+            <div class="dashboard-card">
+                <h3>💬 Discussion Forums</h3>
+                <p>Join course-specific communities to ask questions, share insights, and collaborate</p>
+            </div>
+            <div class="dashboard-card">
+                <h3>📄 Certificates</h3>
+                <p>Earn and display verified certificates on your profile to showcase your achievements</p>
+            </div>
+            <div class="dashboard-card">
+                <h3>🔔 Notifications</h3>
+                <p>Stay updated with course announcements, new resources, and personalized learning suggestions</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="cta-content">
+            <h2>Ready to Start Your Learning Journey?</h2>
+            <p>Join thousands of learners who are transforming their careers and expanding their knowledge</p>
+            <div class="cta-buttons">
+                <button class="btn-primary btn-lg" onclick="openAuthModal('signup')">Sign Up for Free</button>
+                <button class="btn-secondary btn-lg" onclick="alert('Explore more courses first')">Learn More</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h4>AcademiHub</h4>
+                <p>Empowering lifelong learners with world-class education and resources.</p>
+            </div>
+            <div class="footer-section">
+                <h4>For Learners</h4>
+                <ul>
+                    <li><a href="#courses">Browse Courses</a></li>
+                    <li><a href="#resources">Resources</a></li>
+                    <li><a href="#">Pricing</a></li>
+                    <li><a href="#">Free Trial</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>For Educators</h4>
+                <ul>
+                    <li><a href="#">Teach with Us</a></li>
+                    <li><a href="#">Income Opportunities</a></li>
+                    <li><a href="#">Creator Dashboard</a></li>
+                    <li><a href="#">Guidelines</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Contact</a></li>
+                    <li><a href="#">Careers</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Legal</h4>
+                <ul>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Cookie Policy</a></li>
+                    <li><a href="#">Accessibility</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 AcademiHub. All rights reserved. Transforming education, one learner at a time.</p>
+        </div>
+    </footer>
+
+    <!-- Authentication Modal -->
+    <div id="authModal" class="modal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeAuthModal()">&times;</button>
+            <div id="authFormContainer"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
